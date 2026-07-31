@@ -1,0 +1,61 @@
+/* Importação de fontes refinadas */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+/* Importação dos módulos específicos */
+@import url('header.css');
+@import url('index.css');
+@import url('footer.css'); /* ADICIONE ESTA LINHA */
+
+:root {
+    --bg-color: #F9F0F0;
+    --accent-pink: #F0B3B3;
+    --text-dark: #4C3C3B;
+    --white: #ffffff;
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* ... mantenha o restante do style.css
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Botão Global */
+.button {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: var(--accent-pink);
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.button:hover { background-color: var(--text-dark); }
+
+/* Footer Global */
+.footer { background: #4C3C3B; color: white; padding: 60px 10% 20px; }
+.footer-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
+.footer h4 { color: var(--accent-pink); margin-bottom: 20px; }
+.footer p, .footer li, .footer a { color: #d1d1d1; font-size: 0.9rem; text-decoration: none; }
+.copyright { text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid #5e4d4c; font-size: 0.8rem; }
+
+/* Botão WhatsApp Fixo */
+.whatsapp-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    z-index: 1000;
+}
+.whatsapp-button img { width: 100%; }

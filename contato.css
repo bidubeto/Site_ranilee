@@ -1,0 +1,134 @@
+/* contato.css */
+
+.contact-hero {
+    text-align: center;
+    padding: 60px 10% 20px;
+    background-color: #F9F0F0;
+}
+
+.contact-hero h3 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.editorial-italic {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    color: #828467; /* Tom de destaque oliva ou use o rosa original */
+}
+
+.contact-section {
+    padding: 40px 10% 100px;
+    background-color: #F9F0F0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    background: #ffffff;
+    padding: 60px;
+    border-radius: 4px;
+    box-shadow: 20px 20px 0px #F0B3B3; /* Sombra sólida igual à imagem 2 do index */
+}
+
+.info-details {
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.info-details p {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.95rem;
+}
+
+.info-details i {
+    color: #F0B3B3;
+    width: 20px;
+}
+
+/* Formulário Estilizado */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.input-container {
+    position: relative;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e2e2e2;
+    background: #fcfcfc;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    border-color: #F0B3B3;
+    outline: none;
+    background: #fff;
+}
+
+.input-container i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Mapa */
+.map-wrapper {
+    margin-top: 80px;
+    height: 400px;
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 10px 10px 0px #eee;
+}
+
+.map-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+    .contact-hero h3 { font-size: 2.2rem; }
+}
